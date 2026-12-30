@@ -1,6 +1,6 @@
 {
   "name": "bog_leaderboard",
-  "version": "0.0.20261229153805",
+  "version": "0.0.20261230145328",
   "exports": {
     "node": {
       "import": "./node.mjs",
